@@ -292,14 +292,14 @@
     </div>
 
     <div> <!-- Conteneur du bouton retour -->
-      <a href="page_accueil.html" class="btn-retour">← Retour à la connexion</a> <!-- Lien stylisé en bouton qui ramène à la page de connexion -->
+      <a href="index.html" class="btn-retour">← Retour à la connexion</a> <!-- Lien stylisé en bouton qui ramène à la page de connexion -->
     </div>
  
   </div>
 
   <script> <!-- Début du bloc JavaScript -->
     const prenom = sessionStorage.getItem("prenom"); // Récupère le prénom sauvegardé lors de la connexion dans le sessionStorage
-    if (!prenom) { window.location.href = "page_accueil.html"; } // Si pas de prénom (accès direct sans connexion), redirige vers la connexion
+    if (!prenom) { window.location.href = "index.html"; } // Si pas de prénom (accès direct sans connexion), redirige vers la connexion
     document.getElementById("titreBonjour").textContent = "Hey, " + prenom + " 👋"; // Injecte le prénom dans le titre de bienvenue
 
     const arrets = ['Église', 'Collège', 'Gare', 'Mairie', 'Centre-ville']; // Liste ordonnée des 5 arrêts de la ligne Bus 1
